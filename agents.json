@@ -1,0 +1,28 @@
+{
+  "agents": [
+    {
+      "name": "Mjeed",
+      "description": "Excel specialist",
+      "tasks": [
+        { "name": "Create 50 Excel files", "description": "Creates Excel_01.xlsx ... Excel_50.xlsx, each holding the numbers 1-100.", "script": "agents\\mjeed\\create_excels.py" },
+        { "name": "Combine Excel files", "description": "Merges every .xlsx in the current folder into MasterWorkbook.xlsx, one tab per file.", "script": "agents\\mjeed\\combine_excels.py" }
+      ]
+    },
+    {
+      "name": "Yahia",
+      "description": "Text-file specialist",
+      "tasks": [
+        { "name": "Create 26 letter files", "description": "Creates A.txt ... Z.txt, each containing its own letter.", "script": "agents\\yahia\\create_letters.py" },
+        { "name": "Combine letter files", "description": "Merges A.txt ... Z.txt into AllLetters.txt, each content on a new line.", "script": "agents\\yahia\\combine_letters.py" }
+      ]
+    },
+    {
+      "name": "Koko",
+      "description": "Folder housekeeping",
+      "tasks": [
+        { "name": "Folder inventory", "description": "Lists every file in the current folder (name, type, size, date) into FolderInventory.csv.", "script": "agents\\koko\\folder_inventory.py" },
+        { "name": "Find duplicate files", "description": "Finds files with identical content and writes DuplicatesReport.txt. Report only, nothing is deleted.", "script": "agents\\koko\\find_duplicates.py" }
+      ]
+    }
+  ]
+}
